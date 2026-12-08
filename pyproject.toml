@@ -1,0 +1,23 @@
+[project]
+name = "memory-mcp-server"
+version = "0.1.0"
+description = "Memory MCP server for robot agents: where objects were seen, and what fixed a failed skill (SQLite)."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+dependencies = [
+    "fastmcp>=2.11.3",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.scripts]
+memory-mcp-server = "memory_mcp.main:main"
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
